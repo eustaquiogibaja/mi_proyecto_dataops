@@ -1,4 +1,5 @@
 // Código para Lectura de datos
 //inicio
 1. leer del dataset seguros.txt (ruta)
+2. leer del dataset polizas.txt (ruta)
 //fin
